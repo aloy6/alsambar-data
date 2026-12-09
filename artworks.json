@@ -1,0 +1,25 @@
+{
+  "format": "artworks/0.1",
+  "artist": {
+    "name": "Al Sambar",
+    "country": "US",
+    "site": "https://alsambar.art/"
+  },
+  "works": [
+    {
+      "title": "The Fluke",
+      "kind": "sculpture",
+      "original": true,
+      "medium": "Pâte de verre (kiln-cast glass)",
+      "year": 2026,
+      "size": { "height": 17, "width": 14, "depth": 6, "unit": "in" },
+      "price": 3200,
+      "currency": "USD",
+      "status": "available",
+      "url": "https://alsambar.art/#the-fluke",
+      "image": "https://alsambar.art/assets/images/gallery07/812cdb97_original.jpg",
+      "tags": ["glass", "pâte de verre", "whale", "ocean", "California coast", "wildlife", "Wild Glass Coast"]
+    }
+  ],
+  "updated": "2026-12-09"
+}
