@@ -7,19 +7,136 @@
   },
   "works": [
     {
+      "title": "5 Terns",
+      "kind": "wall piece",
+      "original": true,
+      "price": 2525,
+      "currency": "USD",
+      "url": "https://alsambar.art/#five-terns",
+      "image": "https://alsambar.art/assets/images/gallery06/abc6d2ba_original.jpg",
+      "medium": "Fused glass",
+      "size": {
+        "height": 19,
+        "width": 19,
+        "unit": "in",
+        "depth": 0.5
+      },
+      "status": "available",
+      "tags": [
+        "glass",
+        "fused glass",
+        "terns",
+        "birds",
+        "ocean",
+        "California coast",
+        "wildlife"
+      ]
+    },
+    {
+      "title": "Condors over the Sur",
+      "kind": "wall piece",
+      "original": true,
+      "price": 650,
+      "currency": "USD",
+      "url": "https://alsambar.art/#condors-over-the-sur",
+      "image": "https://alsambar.art/assets/images/gallery10/0f6d3d18_original.jpg",
+      "medium": "Fused glass",
+      "size": {
+        "height": 7,
+        "width": 19,
+        "unit": "in",
+        "depth": 0.5
+      },
+      "status": "available",
+      "tags": [
+        "glass",
+        "fused glass",
+        "condors",
+        "birds",
+        "Big Sur",
+        "California coast",
+        "wildlife",
+        "Wild Glass Coast"
+      ]
+    },
+    {
+      "title": "Heron in the Slough",
+      "kind": "wall piece",
+      "original": true,
+      "price": 650,
+      "currency": "USD",
+      "url": "https://alsambar.art/#heron-in-the-slough",
+      "image": "https://alsambar.art/assets/images/gallery09/62817131_original.jpg",
+      "medium": "Fused glass",
+      "size": {
+        "height": 19,
+        "width": 7,
+        "unit": "in",
+        "depth": 0.5
+      },
+      "status": "available",
+      "tags": [
+        "glass",
+        "fused glass",
+        "heron",
+        "birds",
+        "slough",
+        "California coast",
+        "wildlife",
+        "Wild Glass Coast"
+      ]
+    },
+    {
       "title": "The Fluke",
       "kind": "sculpture",
       "original": true,
-      "medium": "Pâte de verre (kiln-cast glass)",
-      "year": 2026,
-      "size": { "height": 17, "width": 14, "depth": 6, "unit": "in" },
-      "price": 3200,
+      "price": 1450,
       "currency": "USD",
-      "status": "available",
       "url": "https://alsambar.art/#the-fluke",
-      "image": "https://alsambar.art/assets/images/gallery07/812cdb97_original.jpg",
-      "tags": ["glass", "pâte de verre", "whale", "ocean", "California coast", "wildlife", "Wild Glass Coast"]
+      "image": "https://alsambar.art/assets/images/gallery07/3e4f5439_original.jpg",
+      "medium": "Pâte de verre (kiln-cast glass)",
+      "size": {
+        "height": 14,
+        "width": 17,
+        "unit": "in",
+        "depth": 6
+      },
+      "status": "available",
+      "tags": [
+        "glass",
+        "pâte de verre",
+        "whale",
+        "ocean",
+        "California coast",
+        "wildlife",
+        "Wild Glass Coast"
+      ],
+      "year": 2026
+    },
+    {
+      "title": "The Great Escape",
+      "kind": "wall piece",
+      "original": true,
+      "price": 6600,
+      "currency": "USD",
+      "url": "https://alsambar.art/#the-great-escape",
+      "image": "https://alsambar.art/assets/images/gallery05/e6f6d4cc_original.jpg",
+      "medium": "Cast glass, steel",
+      "size": {
+        "height": 22,
+        "width": 40,
+        "unit": "in",
+        "depth": 1.5
+      },
+      "status": "available",
+      "tags": [
+        "glass",
+        "cast glass",
+        "steel",
+        "bird",
+        "wall panel"
+      ]
     }
   ],
-  "updated": "2026-12-09"
+  "updated": "2026-12-19"
 }
