@@ -8,7 +8,7 @@
   "works": [
     {
       "title": "5 Terns",
-      "kind": "wall piece",
+      "kind": "other",
       "original": true,
       "price": 2525,
       "currency": "USD",
@@ -29,12 +29,13 @@
         "birds",
         "ocean",
         "California coast",
-        "wildlife"
+        "wildlife",
+        "wall panel"
       ]
     },
     {
       "title": "Condors over the Sur",
-      "kind": "wall piece",
+      "kind": "other",
       "original": true,
       "price": 650,
       "currency": "USD",
@@ -56,12 +57,13 @@
         "Big Sur",
         "California coast",
         "wildlife",
-        "Wild Glass Coast"
+        "Wild Glass Coast",
+        "wall panel"
       ]
     },
     {
       "title": "Heron in the Slough",
-      "kind": "wall piece",
+      "kind": "other",
       "original": true,
       "price": 650,
       "currency": "USD",
@@ -83,7 +85,8 @@
         "slough",
         "California coast",
         "wildlife",
-        "Wild Glass Coast"
+        "Wild Glass Coast",
+        "wall panel"
       ]
     },
     {
@@ -115,7 +118,7 @@
     },
     {
       "title": "The Great Escape",
-      "kind": "wall piece",
+      "kind": "other",
       "original": true,
       "price": 6600,
       "currency": "USD",
